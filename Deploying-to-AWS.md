@@ -10,4 +10,4 @@ There is an expectation that you have general knowledge of AWS services and an A
 * [ECS](https://aws.amazon.com/ecs) (Elastic Container Service)
 * [S3 file storage](https://aws.amazon.com/s3/) (Simple Storage Service)
 * [CloudFormation](https://aws.amazon.com/cloudformation/)
-* [Elastic File System](https://aws.amazon.com/efs/) (EFS)
+* [EFS](https://aws.amazon.com/efs/) (Elastic File System)
