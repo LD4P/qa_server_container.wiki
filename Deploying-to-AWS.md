@@ -8,3 +8,4 @@ There is an expectation that you have general knowledge of AWS services and an A
 
 * [Virtual Private Cloud](https://aws.amazon.com/vpc/?vpc-blogs.sort-by=item.additionalFields.createdDate&vpc-blogs.sort-order=desc) (VPC)
 * [S3 file storage](https://aws.amazon.com/s3/) (Simple Storage Service)
+* [CloudFormation](https://aws.amazon.com/cloudformation/)
