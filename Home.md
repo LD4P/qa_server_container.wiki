@@ -7,12 +7,14 @@ This app can be installed using Docker to serve as a Questioning Authority (QA) 
 ### Deploying
 
 * [[Deploying to AWS]]
-
-### Local Development & Testing
-
 * [[Setting up a development environment]]
 
-### Dependencies
+### Usage
+
+* [[Accessing through a browser]]
+* [[Running accuracy tests]]
+
+### Major Dependencies
 
 * Docker
 * Rails
