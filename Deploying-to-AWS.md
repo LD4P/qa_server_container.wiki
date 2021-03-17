@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 We provide templates that help with the process of deploying this container to Amazon Web Services (AWS).  
 
