@@ -12,7 +12,7 @@ This app can be installed using Docker to serve as a Questioning Authority (QA) 
 ### Usage
 
 * [[Accessing through a browser]]
-* [[Running accuracy tests]]
+* [[Running validation tests]]
 
 ### Major Dependencies
 
