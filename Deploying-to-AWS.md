@@ -4,7 +4,7 @@ We provide templates that help with the process of deploying this container to A
 
 ## Required Background Knowledge
 
-There is an expectation that you have general knowledge of AWS services and an AWS account.  Some of the services you will need to be familiar with are:
+There is an expectation that you have general knowledge of AWS services and an AWS account.  Some of the services you will need to be familiar with and set up in advance are:
 
 * [VPC](https://aws.amazon.com/vpc/?vpc-blogs.sort-by=item.additionalFields.createdDate&vpc-blogs.sort-order=desc) (Virtual Private Cloud) - 
 * [ECS](https://aws.amazon.com/ecs) (Elastic Container Service) - the application running as a Docker container will be deployed to ECS
