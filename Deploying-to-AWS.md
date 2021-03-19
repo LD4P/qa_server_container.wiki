@@ -28,8 +28,6 @@ This primary deployment components are:
   * A volume holding authority configurations that determine which Authoritative Data is available for lookup.
   * A volume holding the database files.
 
-Two templates are provided, a CloudFormation template and a standalone ECS task definition. Both require customization to your environment by populating various values; in the CloudFormation version these values can be passed in as parameters when the stack is created or updated.
-
 
 ![Docker Components on AWS](https://user-images.githubusercontent.com/6855473/111784733-21498080-8892-11eb-86a1-fe15a8230502.png)
 
@@ -44,6 +42,9 @@ To use this deployment, you will need the following pieces of infrastructure in 
 3. A filesystem that the containers can mount. At this point, only EFS volumes are supported, EBS will be supported in the future. This deployment assumes one EFS filesystem with two separate access points. The first access point contains the authority files, and it should be pre-populated with the files you want to use. The second will contain the database storage files, and this should provision itself on the first run. While it's not strictly required, you should also have control over a domain space where you are able to create and update DNS records.
 
 ### Files and Templates
+
+Two templates are provided, a CloudFormation template and a standalone ECS task definition. Both require customization to your environment by populating various values; in the CloudFormation version these values can be passed in as parameters when the stack is created or updated.
+
 
 
 ### Running Templates
