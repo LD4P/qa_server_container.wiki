@@ -37,14 +37,23 @@ This primary deployment components are:
 
 ## Prerequisites
 
+### Setup permissions
+
 The person running the templates must have permissions that allow them to provision the resources created by the templates.
 
-* upload docker images through [ECR console](https://console.aws.amazon.com/ecr/repositories)
+* upload docker images through ECR console
 * create EC2 cluster through ECS
 * request an S3 bucket
 * create EFS mounts
 * set up IAM access roles
 
+### Upload docker images
+
+Upload the application and database docker images through [ECR console](https://console.aws.amazon.com/ecr/repositories)
+
+#### Application docker image
+
+TBD - tentatively - grab from Docker hub - need instructions
 
 # The remainder is under construction...
 
