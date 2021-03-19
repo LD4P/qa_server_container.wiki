@@ -12,6 +12,6 @@ There is an expectation that you have general knowledge of AWS services and an A
 * [EFS](https://aws.amazon.com/efs/) (Elastic File System) - The database and authority configurations are each stored in EFS which allows them to have mountable drives for access through Docker volumes. _(The templates will provision and set these up.)_
 * [CloudFormation](https://aws.amazon.com/cloudformation/) - CloudFormation processes templates and provisions the ECS, S3, and EFS resources based on the configurations in the templates.
 
-
+![Docker Components on AWS](https://user-images.githubusercontent.com/6855473/111784733-21498080-8892-11eb-86a1-fe15a8230502.png)
 
 
