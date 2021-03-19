@@ -28,6 +28,7 @@ This primary deployment components are:
   * A volume holding authority configurations that determine which Authoritative Data is available for lookup.
   * A volume holding the database files.
 
+<br>
 
 ![Docker Components on AWS](https://user-images.githubusercontent.com/6855473/111784733-21498080-8892-11eb-86a1-fe15a8230502.png)
 
