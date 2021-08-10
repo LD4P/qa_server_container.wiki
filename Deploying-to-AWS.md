@@ -39,7 +39,7 @@ This primary deployment components are:
 
 ### Setup permissions
 
-The person running the templates must have permissions that allow them to provision the resources created by the templates.
+The person running the templates must have permissions that allow them to provision the resources created by the templates.  Specifically, the user must be able to...
 
 * upload docker images through ECR console ([ECR console](https://console.aws.amazon.com/ecr/repositories))
 * create EC2 cluster through ECS ([EC2 console](https://console.aws.amazon.com/ec2))
