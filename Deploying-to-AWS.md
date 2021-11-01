@@ -37,6 +37,25 @@ This primary deployment components are:
 
 ## Prerequisites
 
+This section describes structures used by the templates that cannot be created or setup by a template.  The results of these steps will be recorded as `ParameterValue`s in `prerequisites.env`.  The env file is read by `aws-prerequisites.yaml` to complete the setup process.  For all these steps, see [[Required Background Knowledge]] for more information and links to documentation.
+
+Copy `prerequisites.env.example` and name it `prerequisites.env`.  Edit this file and update parameter values as instructed in the following steps.
+
+### AWS VPC ID
+
+Locate your AWS VPC ID.  For many organizations, this will already exist.  If it does not exist, it will need to be created.  This is typically setup by your administrator or central IT service.
+
+
+
+1. Record your organizations AWS VPC ID as the `"ParameterValue"` for `"ParameterKey": "AWSVpcId"` (ex. "vpc-4d4bec2b").  This is required for load balancer configuration and security group rules.  _NOTE: You may have to create the AWS VPC if this is the first time your organization is using AWS.  This is typically setup by your administrator or central IT service._
+2. Select 2 Subnets from your VPC and record the IDs as a comma separated list in the `"ParameterValue"` for `"ParameterKey": "SubnetIds"` (ex. "subnet-d7ad4ca1,subnet-83a890da")
+3. Create an S3 bucket and record the bucket name as the `"ParameterValue"` for `"ParameterKey": "S3BucketName"` (ex. TODO)
+4. Create an EFS database access point and record the TODO as the `"ParameterValue"` for `"ParameterKey": "EFSDatabaseAccessPoint"` (ex. TODO)
+
+### Setup AWS structures not created by templates
+
+
+
 ### Setup permissions
 
 The person running the templates must have permissions that allow them to provision the resources created by the templates.  Specifically, the user must be able to...
