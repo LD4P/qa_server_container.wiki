@@ -6,7 +6,7 @@ This app can be installed using Docker to serve as a Questioning Authority (QA) 
 
 ### Deploying
 
-* [[Deploying to AWS]]
+* [Deploying to AWS](https://github.com/LD4P/qa_server_aws_deploy/wiki)
 * [[Setting up a development environment]]
 
 ### Usage
